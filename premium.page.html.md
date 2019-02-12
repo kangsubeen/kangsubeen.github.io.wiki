@@ -364,10 +364,10 @@
               <ion-select-option value="GUP">GUP</ion-select-option>
               <ion-select-option value="GUS">GUS</ion-select-option>
               <ion-select-option value="GUSD">GUSD</ion-select-option>
-              <ion-select-option value=""></ion-select-option>
-              <ion-select-option value=""></ion-select-option>
-              <ion-select-option value=""></ion-select-option>
-              <ion-select-option value=""></ion-select-option>
+              <ion-select-option value="GVE">GVE</ion-select-option>
+              <ion-select-option value="GVT">GVT</ion-select-option>
+              <ion-select-option value="GXC">GXC</ion-select-option>
+              <ion-select-option value="GXS">GXS</ion-select-option>
               <ion-select-option value=""></ion-select-option>
               <ion-select-option value=""></ion-select-option>
               <ion-select-option value=""></ion-select-option>
